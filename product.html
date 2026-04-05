@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./product.css">
+</head>
+
+<body>
+    <div class="dashboard">
+        <div class="sidebar">
+            <div>
+                <div class="menu-title">Shop Now</div>
+                <a href="./index.html"><div class="menu-item">Dashboard</div></a>
+                <a href="./users.html"><div class="menu-item ">Users</div></a>
+                <a href="./product.html"><div class="menu-item active">Products</div></a>
+                <a href="./order.html"><div class="menu-item">Orders</div></a>
+              <a href="./setting.html"><div class="menu-item">Settings</div></a>  
+            </div>
+            <div class="logout">Logout</div>
+        </div>
+        <div class="header">
+            <div class="logo">ElectroMart</div>
+            <div class="profile">
+                <span>Welcome Admin</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4YreOWfDX3kK-QLAbAL4ufCPc84ol2MA8Xg&s"
+                    alt="" />
+            </div>
+        </div>
+        <div class="main">
+            <div class="content">
+                <div class="content-title">Products</div>
+                <table class="user-table">
+                    <thead>
+                        <tr>
+                            <th>S.NO</th>
+                            <th>Product Name</th>
+                            <th>Product Price</th>
+                            <th>Quantity</th>
+                            <th>Image</th>
+                            <th>Category</th>
+                        </tr>
+                    </thead>
+                    <tbody id="page1" class="table-page">
+                        <tr>
+                            <td>1</td>
+                            <td>Apple iPhone 15 Pro (128GB)</td>
+                            <td>$999.00</td>
+                            <td class="active-status">25</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwHLVJZ2kO1Lz9XWPhRaNVQA-yl7JOGqdEYg&s"
+                                    alt="">
+                            </td>
+                            <td>Smartphone</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Samsung 55" QLED 4K Smart TV</td>
+                            <td>$750.00</td>
+                            <td class="active-status">10</td>
+                            <td>
+                                <img src="data:image/jpeg;base64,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"
+                                    alt="">
+                            </td>
+                            <td>Television</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Sony WH-1000XM5 Noise Cancelling Headphones</td>
+                            <td>$350.00</td>
+                            <td class="active-status">50</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0YwgVFBxIBh2ajMbayP-C7CyMlfGUN5LAbw&s"
+                                    alt="">
+                            </td>
+                            <td>Audio</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Dell XPS 13 Laptop (16GB RAM, 512GB SSD)</td>
+                            <td>$1,200.00</td>
+                            <td class="inactive-status">3</td>
+                            <td>
+                                <img src="https://static.webx.pk/files/83855/Images/dell-xps-13-9345-copilot--pc-laptop---qualcomm-snapdragon-x--83855-2455957-270925083554928.webp"
+                                    alt="">
+                            </td>
+                            <td>Computing</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Logitech MX Master 3S Wireless Mouse</td>
+                            <td>$99.00</td>
+                            <td class="active-status">100</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS42oZ5g9hpcxCK1NHbaxepfRZ8gvpWWoy3UA&s"
+                                    alt="">
+                            </td>
+                            <td>Accessories</td>
+                        </tr>
+                    </tbody>
+
+                    <tbody id="page2" class="table-page">
+                        <tr>
+                            <td>6</td>
+                            <td>Amazon Echo Dot (5th Gen)</td>
+                            <td>$49.99</td>
+                            <td class="active-status">200</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZS0R34QDoLrTQ_FyeX6TN-SE5sscR06YG8A&s"
+                                    alt="">
+                            </td>
+                            <td>Smart Home</td>
+                        </tr>
+
+                        <tr>
+                            <td>7</td>
+                            <td>Anker PowerCore 10,000mAh Power Bank</td>
+                            <td>$29.99</td>
+                            <td class="active-status">150</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS636AewadURWXTiXquANnFrvhbQyD_c-Cx4A&s"
+                                    alt="">
+                            </td>
+                            <td>Accessories</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>DJI Mini 3 Pro Drone</td>
+                            <td>$759.00</td>
+                            <td class="active-status">40</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZno-139I42ZbmTnxFbMG_wKPMcZnaKwiOw&s"
+                                    alt="">
+                            </td>
+                            <td>Camera/Drone</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Fitbit Charge 6 Fitness Tracker</td>
+                            <td>$159.00</td>
+                            <td class="inactive-status">8</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcV4NwuClvtiqQ8ueBVxtd9jMAO8N5s1T4Pg&s"
+                                    alt="">
+                            </td>
+                            <td>Wearable</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Razer BlackWidow V4 Mechanical Keyboard</td>
+                            <td>$169.99</td>
+                            <td class="active-status">30</td>
+                            <td>
+                                <img src="https://static.webx.pk/files/19643/Images/razer-blackwidow-v4-x-keyboard-price-in-pakistan-1-19643-0-061023090304782.jpg"
+                                    alt="">
+                            </td>
+                            <td>Gaming</td>
+                        </tr>
+                        </tbody>
+
+                    <tbody id="page3" class="table-page">
+                        <tr>
+                            <td>11</td>
+                            <td>Apple AirPods Pro (4th Gen)</td>
+                            <td>$249.00</td>
+                            <td class="active-status">50</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBDFmA_iXxQ6r5Zx1Vj-6fWFNlH8cOZsvgw&s"
+                                    alt="">
+                            </td>
+                            <td>Audio/Wearables</td>
+                        </tr>
+
+                        <tr>
+                            <td>12</td>
+                            <td>ReMarkable Paper Pro Tablet</td>
+                            <td>$499.00</td>
+                            <td class="active-status">60</td>
+                            <td>
+                                <img src="https://www.tejar.pk/media/catalog/product/cache/3/image/9df78eab33525d08d6e5fb8d27136e95/r/e/remarkable_11.8_paper_pro_ultimate_paper_tablet_-_tejar_17_.jpg"
+                                    alt="">
+                            </td>
+                            <td>E-Ink/Tablets</td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>Logitech MX Keys Mini</td>
+                            <td>$89.99</td>
+                            <td class="active-status">80</td>
+                            <td>
+                                <img src="https://xcessorieshub.com/wp-content/uploads/2023/08/da95a2d866bd7f8d0e39df5ca89b322b.jpg"
+                                    alt="">
+                            </td>
+                            <td>Peripherals</td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>SoundForge OpenBuds</td>
+                            <td>$149.00</td>
+                            <td class="active-status">90</td>
+                            <td>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc7GB_3l1UYzRsdiOkW9jf66CTNjD4vq9l6g&s"
+                                    alt="">
+                            </td>
+                            <td>Audio/Repairable</td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>Withings Body Scan Pro Station</td>
+                            <td>$399.00</td>
+                            <td class="active-status">30</td>
+                            <td>
+                                <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/bodyscan2.jpg?quality=90&strip=all&crop=1.2135922330097,0,97.572815533981,100"
+                                    alt="">
+                            </td>
+                            <td>Health/IoT</td>
+                        </tr>
+                    </tbody>
+                    </tbody>
+                    </table>
+                      <div class="pagination">
+                        <a href="#page1">1</a>
+                        <a href="#page2">2</a>
+                        <a href="#page3">3</a>
+                    </div>
+
+
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
